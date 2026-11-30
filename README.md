@@ -1,5 +1,3 @@
-<img width="1024" alt="Banner" src="https://github.com/user-attachments/assets/be25f12a-0746-415a-b910-8a60af4167c7">
-
 <h1 align="center">Hi 👋, I'm Merve</h1>
 
 Here's what I've built lately:
